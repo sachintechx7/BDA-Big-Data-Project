@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+derby.log
+archive/
+staging_data/
+checkpoints/
+*.log
+.env
